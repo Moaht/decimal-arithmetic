@@ -18,6 +18,7 @@ import Control.Monad.State (State)
 import {-# SOURCE #-} Numeric.Decimal.Number
 import                Numeric.Decimal.Precision (Precision)
 
+type role Context nominal nominal
 data Context p r
 newContext :: Context p r
 
